@@ -7,7 +7,7 @@
 let uangPembeli = 100000
 let totalBelanja = 36000;
 let uangKembalian = uangPembeli - totalBelanja
-let uangPecahan = [50000, 10000, 5000, 2000]
+let uangPecahan = [50000, 10000, 5000, 2000, 1000]
 
 console.log("Total Belanja:", totalBelanja)
 console.log("Uang Pembeli:", uangPembeli)
